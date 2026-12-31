@@ -6,7 +6,7 @@ workflows:
     '.github/workflows/depup.yaml':
         - 'actions/checkout@v7.0.1'
         - 'chainguard-dev/actions@v1.6.35'
-        - 'reviewdog/action-depup@v1.6.5'
+        - 'reviewdog/action-depup@v1.6.9'
     '.github/workflows/labels.yaml':
         - 'actions/checkout@v7.0.1'
         - 'lannonbr/issue-label-manager-action@4.0.0'
@@ -66,9 +66,9 @@ dependencies:
         commit: 'sha1-e8dbcd8198e86a1e98d5372e55db976fed9ba6f7'
         owner_id: 3685876
         repo_id: 160574490
-    'peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1':
-        ref: 'v8.1.1'
-        commit: 'sha1-5f6978faf089d4d20b00c7766989d076bb2fc7f1'
+    'peter-evans/create-pull-request@v8.1.4':
+        ref: 'v8.1.4'
+        commit: 'sha1-197560e40247a4a511e4a792e6dbcfbcabd37b03'
         owner_id: 18365890
         repo_id: 197176365
     'reviewdog/action-actionlint@v1.85.3':
@@ -81,19 +81,19 @@ dependencies:
         commit: 'sha1-347481655add010a2ae302df34b57c9bcfa0d6e4'
         owner_id: 48765237
         repo_id: 277568797
-    'reviewdog/action-depup@680d0a6dedb9c170ec21b8e1eacf7a1133937743':
+    'reviewdog/action-depup@v1.6.2':
         ref: 'v1.6.2'
         commit: 'sha1-680d0a6dedb9c170ec21b8e1eacf7a1133937743'
         owner_id: 48765237
         repo_id: 234837904
-    'reviewdog/action-depup@v1.6.5':
-        ref: 'v1.6.5'
-        commit: 'sha1-99f7aecf3e4d06d5a3faf190dae5dc79ac530b5a'
+    'reviewdog/action-depup@v1.6.9':
+        ref: 'v1.6.9'
+        commit: 'sha1-9047d4b74b513dab320a8622f22fe2240f82c0b1'
         owner_id: 48765237
         repo_id: 234837904
         uses:
-            - 'peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1'
-            - 'reviewdog/action-depup@680d0a6dedb9c170ec21b8e1eacf7a1133937743'
+            - 'peter-evans/create-pull-request@v8.1.4'
+            - 'reviewdog/action-depup@v1.6.2'
     'reviewdog/action-misspell@v1.31.2':
         ref: 'v1.31.2'
         commit: 'sha1-e7d3587f2dc1c4648266ac00a4ab7142273e8300'
