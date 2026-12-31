@@ -18,7 +18,7 @@ workflows:
         - 'haya14busa/action-update-semver@v1.5.1'
     '.github/workflows/reviewdog.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'github/codeql-action@v4.38.0'
+        - 'github/codeql-action@v4.39.7'
         - 'haya14busa/action-cond@v1.2.1'
         - 'reviewdog/action-actionlint@v1.85.3'
         - 'reviewdog/action-alex@v1.17.0'
@@ -28,7 +28,7 @@ workflows:
         - 'reviewdog/action-shfmt@v1.1.0'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'github/codeql-action@v4.38.0'
+        - 'github/codeql-action@v4.39.7'
         - 'reviewdog/action-setup@v1.5.0'
 dependencies:
     'actions/checkout@v7.0.1':
@@ -41,9 +41,9 @@ dependencies:
         commit: 'sha1-142d22e4cec7c824db396585b9bc86f76f7c1732'
         owner_id: 87436699
         repo_id: 461955941
-    'github/codeql-action@v4.38.0':
-        ref: 'v4.38.0'
-        commit: 'sha1-b96794f015dfd88f77b49b1c93e0fa7110f94c63'
+    'github/codeql-action@v4.39.7':
+        ref: 'v4.39.7'
+        commit: 'sha1-536ab0cf61cdc964bbc218ac93b5274e7c297b2c'
         owner_id: 9919
         repo_id: 259445878
     'haya14busa/action-bumpr@v1.11.4':
