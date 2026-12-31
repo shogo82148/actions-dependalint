@@ -24,7 +24,7 @@ workflows:
         - 'reviewdog/action-alex@v1.17.0'
         - 'reviewdog/action-misspell@v1.31.2'
         - 'reviewdog/action-setup@v1.5.0'
-        - 'reviewdog/action-shellcheck@v1.32.1'
+        - 'reviewdog/action-shellcheck@v1.36.0'
         - 'reviewdog/action-shfmt@v1.1.0'
     '.github/workflows/test.yaml':
         - 'actions/checkout@v7.0.1'
@@ -109,9 +109,9 @@ dependencies:
         commit: 'sha1-d8a7baabd7f3e8544ee4dbde3ee41d0011c3a93f'
         owner_id: 48765237
         repo_id: 286005511
-    'reviewdog/action-shellcheck@v1.32.1':
-        ref: 'v1.32.1'
-        commit: 'sha1-0722bbdb0d47f04c1b53b8734d2422ac63a45ec6'
+    'reviewdog/action-shellcheck@v1.36.0':
+        ref: 'v1.36.0'
+        commit: 'sha1-39385a63cdff3dd57980aa2de7b02d88b9c5a2c8'
         owner_id: 48765237
         repo_id: 211116201
         uses:
