@@ -5,14 +5,14 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/depup.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'chainguard-dev/actions@v1.6.35'
+        - 'chainguard-dev/actions@v1.8.8'
         - 'reviewdog/action-depup@v1.6.9'
     '.github/workflows/labels.yaml':
         - 'actions/checkout@v7.0.1'
         - 'lannonbr/issue-label-manager-action@4.0.0'
     '.github/workflows/release.yaml':
         - 'actions/checkout@v7.0.1'
-        - 'chainguard-dev/actions@v1.6.35'
+        - 'chainguard-dev/actions@v1.8.8'
         - 'haya14busa/action-bumpr@v1.11.4'
         - 'haya14busa/action-cond@v1.2.1'
         - 'haya14busa/action-update-semver@v1.5.1'
@@ -36,9 +36,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'chainguard-dev/actions@v1.6.35':
-        ref: 'v1.6.35'
-        commit: 'sha1-142d22e4cec7c824db396585b9bc86f76f7c1732'
+    'chainguard-dev/actions@v1.8.8':
+        ref: 'v1.8.8'
+        commit: 'sha1-0863f45219c1d06a5b4e5673ac9c479e0c584fa3'
         owner_id: 87436699
         repo_id: 461955941
     'github/codeql-action@v4.39.7':
