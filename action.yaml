@@ -61,7 +61,7 @@ runs:
         INPUT_OUTPUT_DIR: ${{ inputs.output_dir }}
         INPUT_DEPENDALINT_FLAGS: ${{ inputs.dependalint_flags }}
     - if: inputs.reporter == 'sarif'
-      uses: github/codeql-action/upload-sarif@v4.38.0
+      uses: github/codeql-action/upload-sarif@v4.39.7
       with:
         sarif_file: ${{ inputs.output_dir }}
 
